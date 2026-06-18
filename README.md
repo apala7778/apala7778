@@ -1,15 +1,30 @@
-- 👋 Hi, I’m Apala Gupta.
-- 👀 I’m interested in MERN Full Stack Development
-- 💞️ I’m looking to collaborate on Reactjs & Nodejs Projects
-- 📫 Reach me <a href="https://twitter.com/apalagupta4"> on Twitter </a> or connect with me on <a href="https://www.linkedin.com/in/apala-g-33765b226" > LinkedIn </a>
-- checkout my <a href="https://apalagupta.vercel.app/" > Portfolio </a>
+# 👋 Hi, I'm Apala Gupta
 
-<!---
-apala7778/apala7778 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Software Engineer – Full Stack (Backend-Heavy)**  
+Java • Spring Boot 3 • Spring Security 6 • Angular 19 • RabbitMQ • WebSocket
 
-## My Tech stacks are
- HTML5  • CSS3  • JAVASCRIPT  • REACTJS • TAILWIND CSS • NODEJS  • EXPRESSJS  • MONGODB 
+---
 
- 
+### 👀 What I work on
+Production backend systems — REST APIs, distributed messaging, real-time communication,
+and secure authentication flows. I also build reusable Angular frontends that integrate
+cleanly with everything underneath.
+
+### 🔧 Tech Stack
+**Backend:** Java 21, Spring Boot 3, Spring Security 6, REST APIs, RabbitMQ, WebSocket/STOMP, JWT, OAuth2, OpenID Connect, Keycloak, Redis  
+**Frontend:** Angular 19, TypeScript, RxJS, HTML5, CSS3  
+**DevOps & Tools:** Docker, Git, Maven, Jenkins, CI/CD, Postman, Linux  
+**Databases:** Oracle, MySQL, PostgreSQL, H2  
+**Languages:** Java, TypeScript, JavaScript, SQL, C  
+
+### 🚀 Featured Projects
+- **Role-Based API Rate Limiter** — Distributed rate-limiting microservice in Spring Boot 3 + Redis using Token Bucket Algorithm with atomic Lua scripts. Sustains 10,000+ req/min under load.
+- **Student Management System** — Full-stack CRUD app with Spring Boot, Spring Security, Angular, and MySQL. Sub-100ms API response times across 500+ student records.
+
+### 🏆 Achievements
+- 700+ DSA problems solved on LeetCode & GeeksforGeeks
+- Microsoft Azure Track Winner – HackAIthon 2023 (200+ competing teams)
+- Research paper accepted at Springer NGCCOM-2024
+
+### 📫 Connect with me
+[LinkedIn](https://www.linkedin.com/in/apalagupta4/) • [Portfolio](https://apalagupta.vercel.app/) • [LeetCode](https://leetcode.com/apala7778)
